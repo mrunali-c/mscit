@@ -1,0 +1,2 @@
+# mscit
+contains all practicals
